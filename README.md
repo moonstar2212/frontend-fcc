@@ -1,16 +1,33 @@
-# React + Vite
+# Front-End Development Laboratory 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository serves as a collection of mini web applications built using **React.js**, **Next.js**, and **Tailwind CSS**. It includes certification projects from freeCodeCamp (fCC) as well as independent programming logic experiments.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Projects & Progress Directory
 
-## React Compiler
+| Project Name           | Description                                                                                                                                    | Tech Stack          | Status       |
+| :--------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------- | :------------------ | :----------- |
+| **Tic-Tac-Toe**        | A 3x3 grid game featuring automated win condition detection, turn-taking logic (X/O), and a state-reset system without unnecessary re-renders. | React, Tailwind CSS | ✅ Completed |
+| **Currency Converter** | A dynamic currency exchange application optimizing real-time rate calculations through centralized state handling.                             | React, Tailwind CSS | ✅ Completed |
+| **OTP Generator**      | A logic experiment focused on random security token generation with expiration handling.                                                       | React               | ✅ Completed |
+| **Fruit Search App**   | A real-time search engine experiment focusing on optimized input filtering and UI responsiveness.                                              | React               | ✅ Completed |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Core React Concepts Applied
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+While building these projects, my primary focus was implementing clean, scalable, and efficient React design patterns:
+
+- **State Immutability:** Ensuring state predictability by utilizing shallow copies (`[...state]`) before mutating data arrays or objects.
+- **Component Reusability:** Breaking down user interfaces into modular, single-responsibility components for cleaner maintenance.
+- **Conditional Rendering:** Dynamically altering the UI layout based on current application data states or game conditions.
+
+---
+
+## 💻 Local Setup & Installation
+
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/moonstar2212/frontend-fcc.git](https://github.com/moonstar2212/frontend-fcc.git)
+   ```
